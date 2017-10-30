@@ -44,6 +44,7 @@ Este programa genera un archivo con las lecturas obtenidas del casco Emotiv EPOC
 Todo el código fuente para esta sección se encuentra dentro del directorio:
 > /R/RelaxState-Scripts/...
 
+
 ### Generación de Gráficas 
 Nombre del archivo: [*graphics.R*](https://github.com/emotrix/Emotrix/blob/master/R/RelaxState-Scripts/graphics.R)
 
